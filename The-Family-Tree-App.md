@@ -1,5 +1,3 @@
-# The Family Tree App
-
 _The app that let's you generate a family tree!_
 
 # Usage!
