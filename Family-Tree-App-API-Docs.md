@@ -1,6 +1,3 @@
-# Family Tree App API Docs
-
-
 ### Routes
 
 All routes (apart from login and register) are private and require Authentication headers
